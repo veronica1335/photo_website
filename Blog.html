@@ -11,6 +11,27 @@
       <a href="Blog.html" class="clicked_button"><span>BLOG</span></a>
       <a href="Travels.html" class="button"><span>TRAVELS</span></a></center>
 
+
+      <div class="blog-entry">
+        <div class="slideshow-column">
+          <p style="text-indent: 48px;", class="tight-text"><strong>Monterey Bay Aquarium, California (January 3, 2026)</strong></p>
+          <div class="slideshow-container">
+            <div class="Monterey Aquarium Slides"><img src="./blog/Monterey Bay Aquarium/IMG_3498 (Edited).jpg"></div>
+            <div class="Monterey Aquarium Slides"><img src="./blog/Monterey Bay Aquarium/IMG_3504 (Edited).jpg"></div>
+            <div class="Monterey Aquarium Slides"><img src="./blog/Monterey Bay Aquarium/IMG_3575 (Edited).jpg"></div>
+            <div class="Monterey Aquarium Slides"><img src="./blog/Monterey Bay Aquarium/IMG_3576 (Edited).jpg"></div>
+
+            <a class="prev" onclick="plusSlides(-1, 0, 'Monterey Aquarium Slides')">❮</a>
+            <a class="next" onclick="plusSlides(1, 0, 'Monterey Aquarium Slides')">❯</a>
+          </div>
+          <div class="slide-counter" id="counter-0">1 / 4</div>
+        </div>
+
+        <div class="description-column">
+          <p>Went to the Monterey Bay Aquarium but I didn't have my camera with me so these were shot on an older Canon.</p>
+        </div>
+      </div>
+
       <div class="blog-entry">
         <div class="slideshow-column">
           <p style="text-indent: 48px;", class="tight-text"><strong>Hanging Lake, Colorado (July 16, 2025)</strong></p>
@@ -58,11 +79,12 @@
           
 
       <script>
-    let slideIndex = [1,1]; // one per slideshow
+    let slideIndex = [1,1,1]; // one per slideshow
 
     // Initialize all slideshows
     showSlides(1, 0, "Hanging Lake Slides");
     showSlides(1, 1, "Red Roses Slides");
+    showSlides(1, 2, "Monterey Aquarium Slides");
 
     function plusSlides(n, no, className) {
       showSlides(slideIndex[no] += n, no, className);
